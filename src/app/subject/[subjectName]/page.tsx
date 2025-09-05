@@ -1,6 +1,7 @@
+
 "use client";
 
-import { useState } from "react";
+import { useState, use } from "react";
 import { Header } from "@/components/header";
 import { NotesInput } from "@/components/notes-input";
 import { LearningPath } from "@/components/learning-path";
