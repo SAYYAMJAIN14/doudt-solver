@@ -50,7 +50,7 @@ export default function Home() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-muted-foreground">
-                    Browse Maharashtra board textbooks.
+                    Browse Balbharti textbooks.
                   </p>
                 </CardContent>
               </Card>

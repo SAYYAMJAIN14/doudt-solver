@@ -23,7 +23,7 @@ export default function TextbooksPage() {
         <div className="text-center mb-8">
           <h1 className="text-4xl font-bold font-headline flex items-center justify-center gap-3">
             <Library className="h-10 w-10" />
-            Maharashtra Board Textbooks
+            Balbharti Textbooks
           </h1>
           <p className="text-muted-foreground mt-2">Select a standard and subject to view the textbook index.</p>
         </div>
