@@ -65,6 +65,33 @@ export const textbooks: Textbook[] = [
         "रंग मजेचे रंग उदयाचे",
     ]
   },
+  {
+    standard: "10",
+    subject: "Geography",
+    chapters: [
+      "Field Visit",
+      "Location and Extent",
+      "Physiography and Drainage",
+      "Climate",
+      "Natural Vegetation and Wildlife",
+      "Population",
+      "Human Settlements",
+      "Economy and Occupations",
+      "Tourism, Transport and Communication",
+    ]
+  },
+  {
+    standard: "10",
+    subject: "English",
+    chapters: [
+        "Where the Mind is Without Fear",
+        "The Thief's Story",
+        "On Wings of Courage",
+        "All the World's a Stage",
+        "Joan of Arc",
+        "The Alchemy of Nature",
+    ]
+  },
    {
     standard: "9",
     subject: "Math",
@@ -93,6 +120,50 @@ export const textbooks: Textbook[] = [
         "Environmental Management",
         "Information Communication Technology"
     ]
+  },
+  {
+    standard: "9",
+    subject: "History",
+    chapters: [
+      "Sources of History",
+      "India: Events after 1960",
+      "India’s Internal Challenges",
+      "Economic Development",
+      "Education",
+      "Empowerment of Women and Weaker Sections",
+      "Science and Technology",
+      "Industry and Trade",
+      "Changing Life 1",
+      "Changing Life 2",
+    ],
+  },
+    {
+    standard: "9",
+    subject: "Geography",
+    chapters: [
+      "Distributional Maps",
+      "Endogenetic Movements",
+      "Exogenetic Movements Part 1",
+      "Exogenetic Movements Part 2",
+      "Precipitation",
+      "Properties of Sea Water",
+      "International Date Line",
+      "Introduction to Economics",
+      "Trade",
+      "Urbanisation",
+    ],
+  },
+  {
+    standard: "9",
+    subject: "English",
+    chapters: [
+      "Life",
+      "A Synopsis of the Swiss Family Robinson",
+      "Have you ever seen...?",
+      "Please Listen!",
+      "A kabaddi Match",
+      "The Seven Ages of Man",
+    ],
   }
 ];
 

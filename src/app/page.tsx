@@ -4,13 +4,15 @@
 import Link from "next/link";
 import { Header } from "@/components/header";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Book, FlaskConical, Sigma, Languages, Library } from "lucide-react";
+import { Book, FlaskConical, Sigma, Languages, Library, Globe, Quote } from "lucide-react";
 
 const subjects = [
   { name: "Math", icon: <Sigma className="h-8 w-8" />, href: "/subject/math" },
   { name: "Science", icon: <FlaskConical className="h-8 w-8" />, href: "/subject/science" },
   { name: "History", icon: <Book className="h-8 w-8" />, href: "/subject/history" },
   { name: "Marathi", icon: <Languages className="h-8 w-8" />, href: "/subject/marathi" },
+  { name: "Geography", icon: <Globe className="h-8 w-8" />, href: "/subject/geography" },
+  { name: "English", icon: <Quote className="h-8 w-8" />, href: "/subject/english" },
 ];
 
 export default function Home() {
@@ -22,7 +24,7 @@ export default function Home() {
             <h1 className="text-4xl font-bold font-headline">Choose a Subject</h1>
             <p className="text-muted-foreground mt-2">Select a subject to start your study session or browse textbooks.</p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {subjects.map((subject) => (
             <Link href={subject.href} key={subject.name}>
               <Card className="hover:border-primary transition-colors duration-300 cursor-pointer group">
@@ -41,7 +43,7 @@ export default function Home() {
             </Link>
           ))}
             <Link href="/textbooks" key="textbooks">
-              <Card className="hover:border-primary transition-colors duration-300 cursor-pointer group h-full">
+              <Card className="hover:border-primary transition-colors duration-300 cursor-pointer group h-full col-span-1 md:col-span-2 lg:col-span-2">
                 <CardHeader className="flex flex-row items-center justify-between pb-2">
                   <CardTitle className="text-xl font-headline">Textbooks</CardTitle>
                   <div className="text-primary group-hover:scale-110 transition-transform">
