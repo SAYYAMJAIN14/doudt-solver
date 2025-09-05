@@ -1,27 +1,44 @@
+
 "use client";
 
-import { useState } from "react";
+import Link from "next/link";
 import { Header } from "@/components/header";
-import { NotesInput } from "@/components/notes-input";
-import { LearningPath } from "@/components/learning-path";
-import { StudyTools } from "@/components/study-tools";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Book, FlaskConical, Sigma } from "lucide-react";
+
+const subjects = [
+  { name: "Math", icon: <Sigma className="h-8 w-8" />, href: "/subject/math" },
+  { name: "Science", icon: <FlaskConical className="h-8 w-8" />, href: "/subject/science" },
+  { name: "History", icon: <Book className="h-8 w-8" />, href: "/subject/history" },
+];
 
 export default function Home() {
-  const [notes, setNotes] = useState("");
-  const [testResults, setTestResults] = useState("");
-
   return (
     <div className="flex min-h-screen flex-col bg-background font-body">
       <Header />
       <main className="flex-1 container mx-auto p-4 md:p-6 lg:p-8">
-        <div className="grid gap-8 lg:grid-cols-5">
-          <div className="lg:col-span-2 flex flex-col gap-8">
-            <NotesInput value={notes} onChange={setNotes} />
-            <LearningPath notes={notes} testResults={testResults} onTestResultsChange={setTestResults} />
-          </div>
-          <div className="lg:col-span-3">
-            <StudyTools notes={notes} />
-          </div>
+        <div className="text-center mb-8">
+            <h1 className="text-4xl font-bold font-headline">Choose a Subject</h1>
+            <p className="text-muted-foreground mt-2">Select a subject to start your study session.</p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {subjects.map((subject) => (
+            <Link href={subject.href} key={subject.name}>
+              <Card className="hover:border-primary transition-colors duration-300 cursor-pointer group">
+                <CardHeader className="flex flex-row items-center justify-between pb-2">
+                  <CardTitle className="text-xl font-headline">{subject.name}</CardTitle>
+                  <div className="text-primary group-hover:scale-110 transition-transform">
+                    {subject.icon}
+                  </div>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Access notes, flashcards, practice tests and more for {subject.name}.
+                  </p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
         </div>
       </main>
     </div>
