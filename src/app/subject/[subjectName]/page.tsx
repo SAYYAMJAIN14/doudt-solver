@@ -10,7 +10,7 @@ import { StudyTools } from "@/components/study-tools";
 export default function SubjectPage({ params }: { params: { subjectName: string } }) {
   const [notes, setNotes] = useState("");
   const [testResults, setTestResults] = useState("");
-  const subjectName = decodeURIComponent(params.subjectName);
+  const subjectName = decodeURIComponent(use(params).subjectName);
   const capitalizedSubject = subjectName.charAt(0).toUpperCase() + subjectName.slice(1);
 
   return (
