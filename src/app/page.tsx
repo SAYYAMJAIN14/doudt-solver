@@ -4,12 +4,13 @@
 import Link from "next/link";
 import { Header } from "@/components/header";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Book, FlaskConical, Sigma } from "lucide-react";
+import { Book, FlaskConical, Sigma, Languages } from "lucide-react";
 
 const subjects = [
   { name: "Math", icon: <Sigma className="h-8 w-8" />, href: "/subject/math" },
   { name: "Science", icon: <FlaskConical className="h-8 w-8" />, href: "/subject/science" },
   { name: "History", icon: <Book className="h-8 w-8" />, href: "/subject/history" },
+  { name: "Marathi", icon: <Languages className="h-8 w-8" />, href: "/subject/marathi" },
 ];
 
 export default function Home() {
@@ -21,7 +22,7 @@ export default function Home() {
             <h1 className="text-4xl font-bold font-headline">Choose a Subject</h1>
             <p className="text-muted-foreground mt-2">Select a subject to start your study session.</p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {subjects.map((subject) => (
             <Link href={subject.href} key={subject.name}>
               <Card className="hover:border-primary transition-colors duration-300 cursor-pointer group">
